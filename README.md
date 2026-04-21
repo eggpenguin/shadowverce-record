@@ -2,7 +2,6 @@
 
 シャドウバース: World Beyond (WB) の対戦結果を記録・集計するデスクトップアプリです。
 
-![App Screenshot](screenshot.png)
 
 ---
 
